@@ -1,0 +1,142 @@
+:root {
+    --bg-main: #121214;        
+    --bg-surface: #1a1a1e;      
+    --primary: rgb(177, 60, 60);        
+    --primary-hover: rgb(177, 60, 60);  
+    --text-main: #f8f9fa;     
+    --text-muted: #adb5bd;      
+    --border-color: #2a2a32;  
+    --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    --border-radius: 12px;
+}
+
+.login-body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-main);
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 20px;
+    position: relative;
+}
+
+.back-home-link {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: var(--transition-smooth);
+}
+
+.back-home-link:hover {
+    color: var(--primary);
+    transform: translateX(-4px);
+    
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    padding: 48px 40px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.login-form h2 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    border-bottom: 2px solid var(--border-color);
+    font-size: 1rem;
+    transition: var(--transition-smooth);
+}
+
+.input-group label {
+    position: absolute;
+    left: 0;
+    top: 12px;
+    color: var(--text-muted);
+    pointer-events: none;
+    transition: var(--transition-smooth);
+    font-size: 1rem;
+}
+
+.input-group input:focus {
+    border-bottom-color: var(--primary);
+}
+
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+    top: -14px;
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.login-form .btn-primary {
+    width: 100%;
+    padding: 14px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background-color: var(--primary);
+    color: var(--bg-main);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    margin-top: 10px;
+}
+
+.login-form .btn-primary:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgb(177, 60, 60); 
+}
+
+#message {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: rgb(177, 60, 60); 
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 32px 24px;
+    }
+    .back-home-link {
+        top: 20px;
+        left: 20px;
+    }
+}
